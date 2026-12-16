@@ -1,6 +1,9 @@
 # TG-Toolkit
 DNA reverse complimenter, Tm calculator, and handy links added to a custom macro-enabled Word Document for use with DNA and transgenic work in Word.
 
+## Download
+[Download the Latest Version](https://github.com/joseph-shiley/TG-Toolkit/releases/latest)
+
 ## Overview
 Designed for use in transgenic DNA-related workflows that use Word. 
 
