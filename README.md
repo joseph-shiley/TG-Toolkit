@@ -43,6 +43,36 @@ This document contains a custom macro-enabled Office document featuring a Ribbon
 - **Information:**
     Displays information and the current version.
 
+## Security & Trusted Documents
+
+This project contains VBA macros and a custom RibbonX interface. The document is saved in Microsoft Word's macro-enabled format (.docm).
+
+### Microsoft Office Security
+
+Microsoft Word may display a security warning when opening the document. This is normal behavior for macro-enabled documents.
+
+Before enabling macros:
+
+1. Make sure you downloaded the document from this official GitHub repository.
+2. Verify that the downloaded filename and version match the latest release.
+3. Review your organization's security policies if you're using a work computer.
+4. Only enable macros if you trust the source and are comfortable running the VBA code.
+
+### Trusted Documents
+
+Depending on your Microsoft Office security settings, Word may restrict macros in documents downloaded from the internet.
+
+If you trust this project and your organization's policies permit it, consult Microsoft's documentation for managing trusted documents and trusted locations.
+
+**Important:** Do not bypass Office security warnings or enable macros in documents from unknown or unverified sources.
+
+This project is distributed as-is, and users are responsible for following their organization's security requirements.
+
+### Troubleshooting & Additional Resources
+[Microsoft: Macros from the internet are blocked by default](https://learn.microsoft.com/en-us/deployoffice/security/internet-macros-blocked) 
+
+[Microsoft: Trusted locations in Office](https://support.microsoft.com/en-us/office/add-remove-or-change-a-trusted-location-in-microsoft-office)
+
 ## Author and Copyright
 Created by Joseph Shiley.
 Copyright © 2026 Joseph Shiley. All rights reserved.
